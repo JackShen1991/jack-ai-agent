@@ -1,0 +1,40 @@
+# 環境變數（含 API 金鑰，絕對不能進 git）
+.env
+
+# Python 虛擬環境
+.venv/
+venv/
+env/
+
+# Python 編譯檔
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# uv
+.uv/
+
+# 對話歷史與輸出（個人資料）
+data/conversations/
+data/outputs/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# 測試覆蓋率
+.coverage
+htmlcov/
