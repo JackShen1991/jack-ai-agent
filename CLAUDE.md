@@ -91,3 +91,33 @@ MCP 設定檔：`config/mcp_servers.json`
 - `create_validation_image.py` — 產生填寫結果的驗證圖片
 
 **⚠️ Windows 注意事項**：`convert_pdf_to_images.py` 可能需要安裝 `poppler`，其他腳本通常只需 `pypdf` / `pymupdf` 套件。
+
+---
+
+### Frontend Design Skill
+路徑：`skills/frontend-design/`
+
+產製高品質、有個性的網頁介面（HTML/CSS/React），避免 AI 千篇一律的版面。使用前請閱讀：
+
+- `skills/frontend-design/SKILL.md` — 設計流程、排版、色彩、動畫規範
+
+**核心原則**：先決定設計風格（極簡、繁複、復古等），再動手寫程式碼。
+
+---
+
+### Canvas Design Skill
+路徑：`skills/canvas-design/`
+
+使用 HTML Canvas API 產製視覺化圖形與動畫。使用前請閱讀：
+
+- `skills/canvas-design/SKILL.md` — Canvas 繪圖規範與字型使用指引
+- `skills/canvas-design/canvas-fonts/` — 可用的字型資源
+
+---
+
+### Web Artifacts Builder Skill
+路徑：`skills/web-artifacts-builder/`
+
+建立可互動的獨立 Web 元件（單一 HTML 檔案，可直接在瀏覽器執行）。使用前請閱讀：
+
+- `skills/web-artifacts-builder/SKILL.md` — 元件建立規範
