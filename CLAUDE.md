@@ -25,3 +25,53 @@ Jack 的個人日常 AI Agent，用於協助處理文件、產生簡報、搜尋
 - `office/pack.py` — 將 XML 目錄重新打包為 PPTX
 
 **⚠️ Windows 注意事項**：`thumbnail.py` 依賴 LibreOffice 與 pdftoppm，在 Windows 上需額外安裝才能使用。核心的建立/編輯/讀取功能不受影響。
+
+---
+
+### DOCX Skill
+路徑：`skills/docx/`
+
+處理所有 Word 文件操作，包含建立、編輯（含追蹤修訂）與內容擷取。使用前請閱讀：
+
+- `skills/docx/SKILL.md` — 核心流程與設計原則
+
+**輔助腳本**（路徑：`skills/docx/scripts/`）：
+- `accept_changes.py` — 接受文件中的追蹤修訂
+- `comment.py` — 新增/管理文件批註
+- `office/unpack.py` — 將 DOCX 解包為可編輯的 XML 目錄
+- `office/pack.py` — 將 XML 目錄重新打包為 DOCX
+
+---
+
+### XLSX Skill
+路徑：`skills/xlsx/`
+
+處理所有 Excel 試算表操作，包含建立、編輯與資料分析。使用前請閱讀：
+
+- `skills/xlsx/SKILL.md` — 核心流程與設計原則
+
+**輔助腳本**（路徑：`skills/xlsx/scripts/`）：
+- `recalc.py` — 觸發試算表重新計算公式
+- `office/unpack.py` — 將 XLSX 解包為可編輯的 XML 目錄
+- `office/pack.py` — 將 XML 目錄重新打包為 XLSX
+
+---
+
+### PDF Skill
+路徑：`skills/pdf/`
+
+處理 PDF 讀取、表單填寫與內容分析。使用前請閱讀：
+
+- `skills/pdf/SKILL.md` — 核心流程
+- `skills/pdf/forms.md` — 可填寫表單的操作指南
+- `skills/pdf/reference.md` — 技術參考文件
+
+**輔助腳本**（路徑：`skills/pdf/scripts/`）：
+- `convert_pdf_to_images.py` — 將 PDF 轉換為圖片
+- `fill_fillable_fields.py` — 填寫 PDF 表單欄位
+- `fill_pdf_form_with_annotations.py` — 以標注方式填寫非互動式 PDF 表單
+- `extract_form_field_info.py` / `extract_form_structure.py` — 擷取表單結構
+- `check_fillable_fields.py` / `check_bounding_boxes.py` — 驗證表單欄位
+- `create_validation_image.py` — 產生填寫結果的驗證圖片
+
+**⚠️ Windows 注意事項**：`convert_pdf_to_images.py` 可能需要安裝 `poppler`，其他腳本通常只需 `pypdf` / `pymupdf` 套件。
