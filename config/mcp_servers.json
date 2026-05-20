@@ -1,0 +1,11 @@
+{
+  "github": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-github"],
+    "env": {
+      "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+    },
+    "description": "GitHub 操作：讀取 repo、建立 issue、管理 PR 等"
+  }
+}

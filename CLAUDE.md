@@ -28,6 +28,22 @@ Jack 的個人日常 AI Agent，用於協助處理文件、產生簡報、搜尋
 
 ---
 
+## 已安裝的 MCP 服務
+
+MCP 設定檔：`config/mcp_servers.json`
+環境變數範例：`.env.example`
+
+### GitHub MCP
+- **套件**：`@modelcontextprotocol/server-github`（透過 npx 執行）
+- **傳輸方式**：stdio（本地子程序）
+- **需要的環境變數**：`GITHUB_TOKEN`（GitHub Personal Access Token）
+- **能做的事**：讀取 repo 內容、搜尋程式碼、建立/讀取 issue、管理 PR、取得 commit 記錄
+
+**取得 GitHub Token：** https://github.com/settings/tokens
+需要的權限：`repo`、`read:org`
+
+---
+
 ### DOCX Skill
 路徑：`skills/docx/`
 
