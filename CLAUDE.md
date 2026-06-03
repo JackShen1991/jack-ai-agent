@@ -6,6 +6,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Jack 的個人日常 AI Agent，用於協助處理文件、產生簡報、搜尋網路，並透過 MCP 服務擴充能力。
 
+## 產出物存放規則
+
+所有產生的產出物（HTML 報告、簡報、文件、圖片、轉檔結果等）一律存放在專案的 `output/` 資料夾，**不要放在專案根目錄**。
+
 ## 已安裝的 Skills
 
 ### PPTX Skill
@@ -94,30 +98,10 @@ MCP 設定檔：`config/mcp_servers.json`
 
 ---
 
-### Frontend Design Skill
-路徑：`skills/frontend-design/`
+## 全域 Skills（已搬遷至 `~/.claude/skills/`）
 
-產製高品質、有個性的網頁介面（HTML/CSS/React），避免 AI 千篇一律的版面。使用前請閱讀：
+下列 skills 已搬到全域路徑 `C:\Users\JackShen\.claude\skills\`，Claude Code 會自動載入，任何專案都能直接使用，不再需要本檔案描述：
 
-- `skills/frontend-design/SKILL.md` — 設計流程、排版、色彩、動畫規範
-
-**核心原則**：先決定設計風格（極簡、繁複、復古等），再動手寫程式碼。
-
----
-
-### Canvas Design Skill
-路徑：`skills/canvas-design/`
-
-使用 HTML Canvas API 產製視覺化圖形與動畫。使用前請閱讀：
-
-- `skills/canvas-design/SKILL.md` — Canvas 繪圖規範與字型使用指引
-- `skills/canvas-design/canvas-fonts/` — 可用的字型資源
-
----
-
-### Web Artifacts Builder Skill
-路徑：`skills/web-artifacts-builder/`
-
-建立可互動的獨立 Web 元件（單一 HTML 檔案，可直接在瀏覽器執行）。使用前請閱讀：
-
-- `skills/web-artifacts-builder/SKILL.md` — 元件建立規範
+- `frontend-design` — 網頁介面設計（HTML/CSS/React）
+- `canvas-design` — Canvas 視覺與動畫
+- `web-artifacts-builder` — 獨立互動 Web 元件
